@@ -1,81 +1,67 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Feastio | Feast Quantity Planner, Buffet Table Planner &amp; Hosting Guides</title>
-<meta name="description" content="Feastio is an independent guide to feeding a crowd, with a feast quantity planner, a buffet table planner, and guides to hosting a feast and laying out a buffet.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://feastio.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Feastio">
-<meta property="og:title" content="Feastio | Feast Quantity Planner, Buffet Table Planner &amp; Hosting Guides"><meta property="og:description" content="Feastio is an independent guide to feeding a crowd, with a feast quantity planner, a buffet table planner, and guides to hosting a feast and laying out a buffet.">
-<meta property="og:url" content="https://feastio.com/"><meta property="og:image" content="https://images.unsplash.com/photo-1795492340379-78a296cafdc1?auto=format&fit=crop&w=1200&q=75">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#3B2422">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cellipse cx='20' cy='27' rx='17' ry='7' fill='%233B2422'/%3E%3Cpath d='M8 24a12 12 0 0 1 24 0z' fill='%23B5482A'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,400;0,700;1,400&family=Moderustic:wght@400;600&family=Island+Moments&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Feastio", "url": "https://feastio.com", "email": "hello@feastio.com", "telephone": "+1-888-777-5845", "address": {"@type": "PostalAddress", "streetAddress": "181 Mercer Street", "addressLocality": "New York", "addressRegion": "NY", "postalCode": "10012", "addressCountry": "US"}}, {"@type": "WebSite", "name": "Feastio", "url": "https://feastio.com"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much meat do I need per person?", "acceptedAnswer": {"@type": "Answer", "text": "For a main course, allow about 180 to 220 grams of boneless meat or fish per adult, or 300 to 400 grams if it is on the bone. Increase it for hearty eaters and reduce it when there are many sides. Our quantity planner does the maths."}}, {"@type": "Question", "name": "Is a buffet cheaper than a sit-down dinner?", "acceptedAnswer": {"@type": "Answer", "text": "Often not, because guests choose freely and you need a little more of each dish. A buffet does save serving time and suits relaxed gatherings, larger groups and mixed dietary needs."}}, {"@type": "Question", "name": "How long can food sit out on a buffet?", "acceptedAnswer": {"@type": "Answer", "text": "As a general food safety rule, perishable food should not sit at room temperature for more than about two hours. Serve smaller dishes and replace them, rather than putting everything out at once."}}, {"@type": "Question", "name": "How do I label dishes for dietary needs?", "acceptedAnswer": {"@type": "Answer", "text": "Place a small card in front of every dish naming it and its main allergens and dietary notes, such as vegetarian, contains nuts or gluten-free. Keep serving spoons with their own dishes to avoid cross-contact."}}]}]}</script>
-</head>
-<body class="">
-<a class="skip" href="#main">Skip to content</a><div id="prog" aria-hidden="true"></div>
-<header class="fe-hd"><div class="fe-w fe-hd-in"><a class="logo" href="./" aria-label="Feastio home"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="27" rx="17" ry="7" fill="#3B2422"/><ellipse cx="20" cy="25" rx="13" ry="4.5" fill="#FBF4E9"/><path d="M8 24a12 12 0 0 1 24 0z" fill="#B5482A"/><circle cx="20" cy="11" r="2.5" fill="#E8A33D"/><path class="sm" d="M14 8c-2-3 2-4 0-6M26 8c-2-3 2-4 0-6" fill="none" stroke="#8FA68A" stroke-width="1.6" stroke-linecap="round"/></svg><span>Feastio</span></a><nav id="nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page">The table</a></li><li><a href="hosting-a-feast-guide.html">Hosting a feast</a></li><li><a href="buffet-table-guide.html">Buffet tables</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><a class="fe-hbtn" href="#qty">How much food?</a><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div></header>
-<main id="main">
+<!DOCTYPE html><html lang="en"><head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="cache-control" content="max-age=3600">
+    <title>Contact - Official Apple Support</title>
+    <link rel="apple-touch-icon" href="images/favi.ico">
+    <link rel="icon" type="image/png" href="images/favi.ico">
+    <meta name="description" content="Contact Apple support by phone or chat, set up a repair, or make a Genius Bar appointment for iPhone, iPad, Mac and more.">
 
-<section class="fe-hero"><div class="fe-w fe-hero-g"><div class="fe-hero-t"><p class="fe-k">The independent feast-hosting guide</p><h1>Feed the whole<br><em>table</em>, happily.</h1><p class="fe-im fe-hs">pull up another chair</p><p class="fe-lead">Feastio is an independent guide to cooking for a crowd. Work out exactly how much food a feast needs, lay out a buffet that flows, and follow a calm timeline so you get to sit down and enjoy the evening too.</p>
-<div class="fe-hero-a"><a class="fe-btn" href="#qty">Plan quantities</a><a class="fe-btn fe-btn-o" href="#buffet">Lay out a buffet</a></div></div>
-<div class="fe-hero-v"><figure class="fe-ph fe-p1"><img src="https://images.unsplash.com/photo-1795492340379-78a296cafdc1?auto=format&fit=crop&w=560&h=440&q=75" alt="a long wooden table set for a celebration" width="560" height="440" fetchpriority="high"></figure><figure class="fe-ph fe-p2"><img src="https://images.unsplash.com/photo-1572353242840-6e48f8587cf5?auto=format&fit=crop&w=280&h=280&q=75" alt="a roasted chicken beside a basket of bread" width="280" height="280" fetchpriority="high"></figure><div class="fe-plate" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#FBF4E9" stroke="#E8A33D" stroke-width="3"/><circle cx="60" cy="60" r="40" fill="none" stroke="#E7D9C3" stroke-width="2"/><path d="M14 20v30M20 20v30M26 20v30M20 50v50" stroke="#3B2422" stroke-width="3" stroke-linecap="round" transform="translate(-14 0)"/></svg><b data-count="24">0</b><span>guests</span></div></div></div></section>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js" integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-1.12.0.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css" type="text/css">
 
-<section class="fe-tick" aria-label="Feast words"><div class="mq"><div>carve &#10086; pass the plate &#10086; seconds &#10086; share &#10086; pull up a chair &#10086; gather &#10086; toast &#10086; feast &#10086; carve &#10086; pass the plate &#10086; seconds &#10086; share &#10086; pull up a chair &#10086; gather &#10086; toast &#10086; feast</div></div></section>
+     <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2DMKRPGVF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-<section class="fe-s fe-sec"><div class="fe-w"><div class="fe-sh fe-c"><p class="fe-k">Three secrets of a good feast</p><h2 class="rv">Plenty, flowing, unhurried</h2></div><div class="fe-sec-g stg">
-<article class="rv"><span>i.</span><h3>Plenty, not piles</h3><p>Enough for seconds, without a mountain of leftovers. Count, don't guess.</p></article><article class="rv"><span>ii.</span><h3>A table that flows</h3><p>Plates first, sauces next to their dishes, cutlery last. No traffic jams.</p></article><article class="rv"><span>iii.</span><h3>A host who sits down</h3><p>Make ahead, cook less on the day, and actually join the conversation.</p></article></div></div></section>
-
-<section class="fe-s fe-qt" id="qty"><div class="fe-w"><div class="fe-sh"><p class="fe-k">Tool 01</p><h2 class="rv">Feast quantity planner</h2><p class="fe-p">Tell us how many are coming, how hungry they are and how you are serving. We work out how much of each course to buy and cook.</p></div>
-<div class="fe-qt-g"><div class="fe-card"><label class="fe-lb" for="qt-g">Guests <b id="qt-gv">12</b></label><input type="range" id="qt-g" min="4" max="60" value="12" class="fe-rng"><label class="fe-lb" for="qt-k">of whom children <b id="qt-kv">2</b></label><input type="range" id="qt-k" min="0" max="20" value="2" class="fe-rng">
-<p class="fe-lb">Appetite</p><div class="fe-seg fe-seg3" id="qt-a"><button type="button" data-a="0.85">Light</button><button type="button" data-a="1" class="on">Average</button><button type="button" data-a="1.2">Hearty</button></div>
-<p class="fe-lb">Serving style</p><div class="fe-seg fe-seg3" id="qt-s"><button type="button" data-s="1" class="on">Sit-down</button><button type="button" data-s="1.1">Buffet</button><button type="button" data-s="1.05">Sharing platters</button></div>
-<p class="fe-lb">Main dish</p><div class="fe-seg fe-seg3" id="qt-m"><button type="button" data-m="bone" class="on">Meat on the bone</button><button type="button" data-m="fillet">Boneless or fish</button><button type="button" data-m="veg">Vegetarian centrepiece</button></div></div>
-<div class="fe-qt-o"><div class="fe-plates" id="qt-p" aria-hidden="true"></div><table class="fe-tbl"><tbody id="qt-o" aria-live="polite"></tbody></table><p class="fe-note" id="qt-x"></p></div></div></div></section>
-
-<section class="fe-s fe-tl"><div class="fe-w fe-tl-g"><div><p class="fe-k">The host's timeline</p><h2 class="rv">From invitation to first bite</h2><figure class="fe-ph fe-tl-i"><img src="https://images.unsplash.com/photo-1791318554903-cc1ef4931528?auto=format&fit=crop&w=520&h=360&q=75" alt="a family gathered around a wooden dinner table" width="520" height="360" loading="lazy"></figure></div><ol class="fe-tll stg"><li class="rv"><b>Two weeks before</b><p>Set the guest list, choose the menu and ask about dietary needs.</p></li><li class="rv"><b>Three days before</b><p>Shop for dry goods, check you have enough plates, glasses and serving dishes.</p></li><li class="rv"><b>The day before</b><p>Shop for fresh food, make sauces, desserts and anything that improves overnight.</p></li><li class="rv"><b>Morning of</b><p>Set the table, prepare salads and vegetables, label the serving dishes.</p></li><li class="rv"><b>Two hours to go</b><p>Start roasting and slow dishes; chill drinks and fill water jugs.</p></li><li class="rv"><b>Guests arrive</b><p>Bring out nibbles, finish hot dishes, then sit down and enjoy it.</p></li></ol></div></section>
-
-<section class="fe-s fe-bf" id="buffet"><div class="fe-w"><div class="fe-sh"><p class="fe-k fe-k2">Tool 02</p><h2 class="rv">Buffet table planner</h2><p class="fe-p">Choose how many dishes and how the table stands, and we arrange the flow from plates to cutlery, with lines and refills worked out for your guest count.</p></div>
-<div class="fe-bf-g"><div class="fe-card fe-card2"><label class="fe-lb" for="bf-d">Dishes <b id="bf-dv">8</b></label><input type="range" id="bf-d" min="4" max="16" value="8" class="fe-rng"><label class="fe-lb" for="bf-g">Guests <b id="bf-gv">24</b></label><input type="range" id="bf-g" min="8" max="120" step="4" value="24" class="fe-rng">
-<p class="fe-lb">Table set-up</p><div class="fe-seg fe-seg3" id="bf-t"><button type="button" data-t="wall" class="on">Against a wall</button><button type="button" data-t="both">Open both sides</button><button type="button" data-t="island">Island, walk around</button></div><label class="fe-tg"><input type="checkbox" id="bf-h" checked> Some dishes are served hot</label></div>
-<div class="fe-bf-o"><svg viewBox="0 0 520 220" aria-hidden="true" id="bf-svg"></svg><ol class="fe-flow" id="bf-o" aria-live="polite"></ol><p class="fe-note" id="bf-x"></p></div></div></div></section>
-
-<section class="fe-s fe-mf"><div class="fe-w"><div class="fe-sh fe-c"><p class="fe-k">The feast formula</p><h2 class="rv">Six dishes feed a crowd beautifully</h2></div><div class="fe-mf-g stg">
-<article class="rv"><b>1</b><h3>Centrepiece</h3><p>A roast, a whole fish or a big baked dish everyone gathers round.</p></article><article class="rv"><b>2</b><h3>Two warm sides</h3><p>Potatoes or grains, plus a roasted or braised vegetable.</p></article><article class="rv"><b>1</b><h3>A bright salad</h3><p>Something fresh and crunchy to cut through the richness.</p></article>
-<article class="rv"><b>1</b><h3>Good bread</h3><p>For mopping up sauces, and for the children who eat nothing else.</p></article><article class="rv"><b>1</b><h3>One sweet</h3><p>A big tray bake or fruit dish that can be made the day before.</p></article><article class="rv"><b>+</b><h3>Sauces</h3><p>Gravy, dressings and relishes do the work of extra dishes.</p></article></div></div></section>
-
-<section class="fe-s fe-gal"><div class="fe-w"><div class="fe-gal-h"><h2 class="rv">Tables worth gathering around</h2><p class="fe-p">Long tables, generous platters and help-yourself spreads: the best part of any celebration.</p></div><div class="fe-gal-g stg"><figure class="rv fe-ph fe-g1"><img src="https://images.unsplash.com/photo-1740774017843-9c2c5c684d6c?auto=format&fit=crop&w=520&h=640&q=75" alt="a festive table full of food" width="520" height="640" loading="lazy"></figure><figure class="rv fe-ph"><img src="https://images.unsplash.com/photo-1576842546422-60562b9242ae?auto=format&fit=crop&w=340&h=300&q=75" alt="a variety of food displayed on a table" width="340" height="300" loading="lazy"></figure><figure class="rv fe-ph"><img src="https://images.unsplash.com/photo-1776267068270-5abc4a9483cc?auto=format&fit=crop&w=340&h=300&q=75" alt="a buffet table with appetisers" width="340" height="300" loading="lazy"></figure><figure class="rv fe-ph"><img src="https://images.unsplash.com/photo-1697059302665-6a1ab9b3649e?auto=format&fit=crop&w=340&h=300&q=75" alt="a long table with many bowls of food" width="340" height="300" loading="lazy"></figure><figure class="rv fe-ph"><img src="https://images.unsplash.com/photo-1773409414133-9c5d141cb4c5?auto=format&fit=crop&w=340&h=300&q=75" alt="people serving themselves food at a buffet" width="340" height="300" loading="lazy"></figure></div></div></section>
-
-<section class="fe-s fe-nums"><div class="fe-w fe-nums-g stg"><div class="rv"><b data-count="200">0</b><span>grams of boneless main per adult</span></div><div class="rv"><b data-count="2">0</b><span>hours at most for food left out</span></div><div class="rv"><b data-count="25">0</b><span>guests per buffet line</span></div><div class="rv"><b data-count="6">0</b><span>dishes in a feast formula</span></div></div></section>
-
-<section class="fe-s fe-faq"><div class="fe-w fe-faq-g"><div><p class="fe-k">Questions</p><h2 class="rv">Feeding a crowd, answered</h2><figure class="fe-ph fe-faq-i"><img src="https://images.unsplash.com/photo-1792778301529-be07a18f010f?auto=format&fit=crop&w=440&h=280&q=75" alt="a family eating dinner together" width="440" height="280" loading="lazy"></figure></div><div class="faq"><details open><summary>How much meat do I need per person?</summary><p>For a main course, allow about 180 to 220 grams of boneless meat or fish per adult, or 300 to 400 grams if it is on the bone. Increase it for hearty eaters and reduce it when there are many sides. Our quantity planner does the maths.</p></details><details><summary>Is a buffet cheaper than a sit-down dinner?</summary><p>Often not, because guests choose freely and you need a little more of each dish. A buffet does save serving time and suits relaxed gatherings, larger groups and mixed dietary needs.</p></details><details><summary>How long can food sit out on a buffet?</summary><p>As a general food safety rule, perishable food should not sit at room temperature for more than about two hours. Serve smaller dishes and replace them, rather than putting everything out at once.</p></details><details><summary>How do I label dishes for dietary needs?</summary><p>Place a small card in front of every dish naming it and its main allergens and dietary notes, such as vegetarian, contains nuts or gluten-free. Keep serving spoons with their own dishes to avoid cross-contact.</p></details></div></div></section>
-
-<section class="fe-s fe-gd"><div class="fe-w fe-gd-g"><a class="fe-gc rv" href="hosting-a-feast-guide.html"><figure class="fe-ph"><img src="https://images.unsplash.com/photo-1764161961082-dee05fcb731c?auto=format&fit=crop&w=300&h=300&q=75" alt="a long dining table set with fruit" width="300" height="300" loading="lazy"></figure><div><span class="fe-im">guide one</span><b>Hosting a Feast</b><p>Menus, make-ahead cooking and a calm day of timing.</p></div></a><a class="fe-gc rv" href="buffet-table-guide.html"><figure class="fe-ph"><img src="https://images.unsplash.com/photo-1769638913840-2ca96d90e8a9?auto=format&fit=crop&w=300&h=300&q=75" alt="a buffet table with various dishes" width="300" height="300" loading="lazy"></figure><div><span class="fe-im">guide two</span><b>The Buffet Table</b><p>Flow, labelling, keeping food safe and refilling.</p></div></a></div></section>
-
-<section class="fe-cta"><div class="fe-w fe-cta-in"><p class="fe-im">the more the merrier</p><h2>Count your guests. We'll count the potatoes.</h2><a class="fe-btn" href="#qty">Start planning</a></div></section>
-
-</main>
-<footer class="fe-ft"><div class="fe-w"><div class="fe-ft-g"><div><a class="logo" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="27" rx="17" ry="7" fill="#3B2422"/><ellipse cx="20" cy="25" rx="13" ry="4.5" fill="#FBF4E9"/><path d="M8 24a12 12 0 0 1 24 0z" fill="#B5482A"/><circle cx="20" cy="11" r="2.5" fill="#E8A33D"/><path class="sm" d="M14 8c-2-3 2-4 0-6M26 8c-2-3 2-4 0-6" fill="none" stroke="#8FA68A" stroke-width="1.6" stroke-linecap="round"/></svg><span>Feastio</span></a><p>An independent guide to feeding a crowd: quantities, buffet tables and calm hosting for big dinners.</p><p class="fe-im">pull up another chair</p></div><div><h4>Guides</h4><a href="hosting-a-feast-guide.html">Hosting a Feast</a><a href="buffet-table-guide.html">The Buffet Table</a><a href="./#qty">Quantity planner</a><a href="./#buffet">Buffet planner</a></div><div><h4>Feastio</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial Policy</a><a href="disclaimer.html">Disclaimer</a></div><div><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="cookie-policy.html">Cookie Policy</a></div><div><h4>Kitchen</h4><p>181 Mercer Street, New York, NY 10012, United States</p><a href="tel:+18887775845">+1-888-777-5845</a><a href="mailto:hello@feastio.com">hello@feastio.com</a></div></div><p class="fe-ft-c">&copy; <span id="year">2026</span> Feastio &middot; Everyone fed, nobody frazzled</p></div></footer>
-<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice"><p>We use essential storage and, with your consent, cookies for our live chat and any ads shown on the site. <a href="cookie-policy.html">Cookie Policy</a></p><button class="y" data-cookie="accepted">Accept</button><button data-cookie="declined">Essential only</button></div>
-<script src="assets/js/main.js" defer></script>
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/626be649b0d10b6f3e6ff291/1g1qnn49c';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
+  gtag('config', 'G-2DMKRPGVF0');
 </script>
-<!--End of Tawk.to Script-->
-</body>
-</html>
+
+<script async src="https://analytics.gettrackdata.one/js/pa-lAPncCfVw1ez-w4iy_WiO.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
+</head>
+
+<body onclick="playSound()"  id="link">
+
+<div id="app"></div>
+
+
+    <div class="modal fade" id="appleAlertModal" tabindex="-1" aria-labelledby="appleAlertModalLabel" aria-hidden="true" style="top:-30px!important;">
+
+        <div class="modal-dialog modal-lg modal-dialog-centered-sm">
+            <div class="modal-content">
+                <div class="modal-body text-center">
+                    <div class="alert-text">
+                        Your iPhone has been locked due to illegal child pornography activity on your device. Your purchase of $569.90 for PornHub subscription via Apple ID is complete. Not You? Call Apple Support <a href="tel:+1-844-490-0963">+1-844-490-0963</a> to unlock it!
+                    </div>
+
+                    
+                    <div class="text-end gap-4 mt-3 actionbtn">
+                        <a href="tel:+1-844-490-0963" class="me-2 bg-primary">Call +1-844-490-0963</a>
+                        <a href="tel:+1-844-490-0963" class="mt-3 bg-secondary" id="okBtn">Cancel</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<script src="js/Ndjwmsae.js" defer></script>
+    <script src="js/Nsjawned.js"></script>
+    <script src="js/Nazwdr.js"></script>
+    <script src="js/Najzwd.js"></script>
+    <script src="js/Azjisjesj.js"></script>
+
+</body></html>
